@@ -23,7 +23,7 @@ export const perfil = {
   contato: [
     { k: "e-mail", label: "guilherme.morais23@outlook.com", href: "mailto:guilherme.morais23@outlook.com" },
     { k: "GitHub", label: "github.com/guilhermemorais23", href: "https://github.com/guilhermemorais23" },
-    { k: "LinkedIn", label: "in/guilherme-morais", href: "https://www.linkedin.com/in/guilherme-morais-5b028a3aa" },
+    { k: "LinkedIn", label: "in/guilherme-morais-fullstack", href: "https://www.linkedin.com/in/guilherme-morais-fullstack/" },
     { k: "WhatsApp", label: "(11) 97096-8721", href: "https://wa.me/5511970968721" },
   ],
 };
