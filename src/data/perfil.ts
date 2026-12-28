@@ -3,8 +3,8 @@ import type { L10n } from "../lib/i18n";
 export const perfil = {
   nome: "Guilherme Morais",
   titulo: {
-    pt: "Guilherme Morais | Desenvolvedor Web",
-    en: "Guilherme Morais | Web Developer",
+    pt: "Guilherme Morais | Desenvolvedor Full Stack",
+    en: "Guilherme Morais | Full Stack Developer",
   } satisfies L10n,
   descricao: {
     pt: "Desenvolvedor full-stack (PJ) em João Pessoa. Aplicações web e mobile de ponta a ponta com TypeScript, React, Next.js e Node.",
@@ -12,11 +12,11 @@ export const perfil = {
   } satisfies L10n,
   sobre: {
     pt: [
-      "Desenvolvedor web desde 2022, em empresa de software e como freelancer, criando aplicações web e mobile do front-end ao back-end. Trabalho com integração de APIs, autenticação com JWT e Firebase Auth, modelagem de dados e SQL em PostgreSQL — incluindo escrever migrations e conduzir uma migração de MongoDB para PostgreSQL/Supabase.",
+      "Desenvolvedor full stack desde 2022, em empresa de software e como freelancer, criando aplicações web e mobile do front-end ao back-end. Trabalho com integração de APIs, autenticação com JWT e Firebase Auth, modelagem de dados e SQL em PostgreSQL — incluindo escrever migrations e conduzir uma migração de MongoDB para PostgreSQL/Supabase.",
       "Nos projetos mais recentes uso principalmente TypeScript, React e Next.js no front-end e Node/Express no back-end, com integrações de e-mail, WhatsApp, geração de PDF e um assistente com a API da Claude (SDK da Anthropic). Deploy em Render, Railway, Firebase e Cloudflare, com Docker e pipelines de CI/CD no GitHub Actions. Também desenvolvi um sistema em parceria com um colega de faculdade, atuando na arquitetura e na implementação.",
     ],
     en: [
-      "Web developer since 2022, at a software company and as a freelancer, building web and mobile apps from front-end to back-end. I work with API integration, JWT and Firebase authentication, data modeling and SQL on PostgreSQL — including writing migrations and running a MongoDB-to-PostgreSQL/Supabase migration.",
+      "Full stack developer since 2022, at a software company and as a freelancer, building web and mobile apps from front-end to back-end. I work with API integration, JWT and Firebase authentication, data modeling and SQL on PostgreSQL — including writing migrations and running a MongoDB-to-PostgreSQL/Supabase migration.",
       "In recent projects I mainly use TypeScript, React and Next.js on the front-end and Node/Express on the back-end, with email, WhatsApp and PDF-generation integrations and an in-app assistant built on the Claude API (Anthropic SDK). Deploys on Render, Railway, Firebase and Cloudflare, with Docker and CI/CD pipelines on GitHub Actions. I also built a system in partnership with a university colleague, working on architecture and implementation.",
     ],
   },
