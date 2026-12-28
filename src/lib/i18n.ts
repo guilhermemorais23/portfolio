@@ -58,8 +58,8 @@ export const ui = {
   },
   projects: {
     note: {
-      pt: "dois sistemas em uso real — como não dá pra expor dados, cada um tem uma demo navegável com dados fictícios",
-      en: "two systems in real use — since real data can't be exposed, each has a navigable demo with fictional data",
+      pt: "sistemas em uso real e projetos públicos — onde não dá pra expor dados de cliente, há uma demo navegável com dados fictícios",
+      en: "systems in real use and public projects — where client data can't be exposed, there is a navigable demo with fictional data",
     },
     repo: { pt: "repositório →", en: "repository →" },
     repoPrivate: { pt: "repositório privado", en: "private repository" },
