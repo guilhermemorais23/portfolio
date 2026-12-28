@@ -1,0 +1,1 @@
+import{j as e}from"./index.js";var t=t=>`par:credit-card:${t}${e()}`;function n(e){if(!e)return null;try{return localStorage.getItem(t(e))}catch{return null}}function r(e,n){if(e)try{n===null?localStorage.removeItem(t(e)):localStorage.setItem(t(e),n)}catch{}}function i(e,t){return e===`none`?`none`:e&&t.includes(e)?e:null}export{i as n,r,n as t};

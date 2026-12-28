@@ -1,0 +1,37 @@
+body { padding-bottom: 60px; }
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#guia { position: fixed; inset: auto 0 0; z-index: 90; display: flex; align-items: center; gap: 8px; padding: 8px 16px; background: #10233d; color: #fff; font-size: 14px; }
+#passo { flex: 1; min-width: 0; line-height: 1.35; }
+#passo b { color: #a9cdf5; margin-right: 6px; }
+#guia button, #guia select { min-height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid #4a6586; background: #1b3454; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+#guia #ir { background: #fff; color: #10233d; border-color: #fff; }
+#guia :focus-visible { outline: 2px solid #a9cdf5; outline-offset: 2px; }
+#avisos { position: fixed; top: 16px; right: 16px; left: 16px; z-index: 95; display: grid; gap: 8px; justify-items: end; pointer-events: none; }
+#avisos p { max-width: 360px; padding: 12px 16px; border-radius: 12px; background: #fff; border: 1px solid #b9d3f0; color: #12304f; font-size: 14px; font-weight: 600; box-shadow: 0 10px 30px rgb(16 35 61 / 0.18); }
+.demo-gaveta { position: fixed; inset: 0; z-index: 80; background: rgb(15 23 42 / 0.5); }
+.demo-gaveta > div { width: 288px; height: 100%; overflow: auto; padding: 16px 16px 72px; background: #fff; }
+.demo-lista { position: absolute; left: 0; right: 0; z-index: 50; margin-top: 4px; overflow: hidden; border: 1px solid #93c5fd; border-radius: 12px; background: #fff; box-shadow: 0 10px 24px rgb(15 23 42 / 0.15); }
+.demo-lista button { display: block; width: 100%; min-height: 44px; padding: 0 16px; text-align: left; }
+.demo-lista button:hover { background: #eff6ff; }
+.demo-perfis { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
+.demo-perfis p { grid-column: 1 / -1; text-align: center; font-size: 14px; color: #475569; }
+.demo-perfis button { min-height: 44px; border: 1px solid #93c5fd; border-radius: 12px; font-weight: 600; color: #1d4ed8; background: #fff; }
+.demo-perfis button:hover { background: #eff6ff; }
+.demo-assinar { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; background: #fff; }
+.demo-assinar div { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #93c5fd; }
+.demo-assinar strong { flex: 1; font-size: 14px; }
+.demo-assinar button { min-height: 40px; padding: 0 14px; border: 1px solid #60a5fa; border-radius: 8px; font-size: 14px; font-weight: 700; }
+.demo-assinar button:last-child { background: #1d4ed8; color: #fff; }
+.demo-assinar canvas { flex: 1; min-height: 0; width: 100%; touch-action: none; cursor: crosshair; }
+/* janelas do sistema param acima da barra da demonstração */
+#tela .fixed.inset-0 { bottom: 58px; }
+#tela .fixed.inset-0 > .overflow-y-auto { max-height: 100%; }
+[hidden] { display: none !important; }
+@media (max-width: 760px) {
+  body { padding-bottom: 116px; }
+  #tela .fixed.inset-0 { bottom: 104px; }
+  #guia { flex-wrap: wrap; padding: 8px 12px; }
+  #passo { flex: 1 0 100%; font-size: 13px; }
+  #guia button, #guia select { padding: 0 10px; font-size: 13px; }
+  #guia #ir { flex: 1; }
+}

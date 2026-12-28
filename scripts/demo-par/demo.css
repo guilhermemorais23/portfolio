@@ -1,0 +1,10 @@
+/* No celular o selo é uma faixa no topo, que sobe junto com a página. No PC, fica no canto. */
+.demo-selo {
+  display: flex; align-items: center; justify-content: center; gap: 10px; padding: 4px 12px;
+  background: #0f1b3d; color: #fff; font: 600 12px/1.2 "Plus Jakarta Sans", system-ui, sans-serif;
+}
+.demo-selo button { min-height: 32px; padding: 0 12px; border: 0; background: none; color: #a9c1ff; font: inherit; text-decoration: underline; cursor: pointer; }
+.demo-selo button:focus-visible { outline: 2px solid #7aa2ff; outline-offset: -2px; }
+@media (min-width: 900px) {
+  .demo-selo { position: fixed; right: 16px; bottom: 16px; z-index: 40; padding: 2px 6px 2px 16px; border-radius: 999px; box-shadow: 0 6px 20px rgb(15 27 61 / 0.25); }
+}

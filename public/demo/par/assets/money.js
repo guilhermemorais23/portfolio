@@ -1,0 +1,1 @@
+function e(e){let t=e.trim().replace(/\s|R\$/g,``);return t.includes(`,`)?/^\d{1,3}(\.\d{3})*,\d*$|^\d+,\d*$/.test(t)?Number(t.replace(/\./g,``).replace(`,`,`.`)):NaN:/^\d{1,3}(\.\d{3})+$/.test(t)?Number(t.replace(/\./g,``)):Number(t)}function t(e){return e.toFixed(2).replace(`.`,`,`)}export{t as n,e as t};
