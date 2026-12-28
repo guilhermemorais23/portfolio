@@ -48,9 +48,9 @@ public/
 
 1. **Settings → Pages → Build and deployment → Source: `GitHub Actions`.**
 2. Merge na `main` → o workflow publica sozinho em
-   `https://guilhermemorais23.github.io/portifolio/`.
+   `https://guilhermemorais23.github.io/portfolio/`.
 
-O `astro.config.mjs` já usa `base: "/portifolio/"` (repo mantém o nome
-`portifolio`). Se um dia o repo for renomeado para
+O `astro.config.mjs` já usa `base: "/portfolio/"` (repo mantém o nome
+`portfolio`). Se um dia o repo for renomeado para
 `guilhermemorais23.github.io`, trocar `base` para `"/"` e a `Sitemap:` em
 `public/robots.txt`.
