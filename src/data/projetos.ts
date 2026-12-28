@@ -18,13 +18,28 @@ export interface Projeto {
 
 export const projetos: Projeto[] = [
   {
-    nome: "Gerenciador de OS",
+    nome: "GerenciadorOS",
+    sufixo: { pt: "— sistema sob medida para a Sertech", en: "— custom system for Sertech" },
     ano: "2025—26",
     descricao: {
-      pt: "Sistema de ordens de serviço para uma empresa de manutenção. Quatro perfis (admin, técnico e portal do cliente), fluxo de antes/depois com fotos e assinatura, geração de PDF e disparo de WhatsApp e e-mail. Feito em parceria — atuei na arquitetura, na implementação e na migração do banco de MongoDB para PostgreSQL/Supabase (com migrations).",
-      en: "Service-order system for a maintenance company. Four roles (admin, technician and a client portal), a before/after flow with photos and signature, PDF generation and WhatsApp and email dispatch. Built in partnership — I worked on architecture, implementation and the database migration from MongoDB to PostgreSQL/Supabase (with migrations).",
+      pt: "Sistema de ordens de serviço feito sob medida para a Sertech, empresa que o usa na operação diária. Perfis de acesso, fluxo de antes/depois com fotos e assinatura do cliente, geração de PDF e disparo de WhatsApp e e-mail. Atuei na arquitetura, na implementação e na migração do banco de MongoDB para PostgreSQL/Supabase (com migrations). Cliente pagante, em uso real.",
+      en: "Service-order system built to measure for Sertech, the company that uses it in its daily operation. Access roles, a before/after flow with photos and client signature, PDF generation and WhatsApp and email dispatch. I worked on architecture, implementation and the database migration from MongoDB to PostgreSQL/Supabase (with migrations). Paying client, in real use.",
     },
     stack: ["Next.js", "React", "Node / Express", "Supabase", "PostgreSQL", "JWT"],
+    links: [
+      { tipo: "repo-private" },
+      { tipo: "demo", href: "/demo/gerenciador-os/" },
+    ],
+  },
+  {
+    nome: "OSmart",
+    sufixo: { pt: "— GerenciadorOS 2.0 (SaaS)", en: "— GerenciadorOS 2.0 (SaaS)" },
+    ano: "2026",
+    descricao: {
+      pt: "A evolução do GerenciadorOS como SaaS multiempresa para prestadores de serviço em geral — elétrica, ar-condicionado e outros ramos. Cada empresa vê só os próprios dados: orçamentos, ordens de serviço, agenda, equipe e recebimentos. Tem um cliente pagante mensal da área de ar-condicionado.",
+      en: "The evolution of GerenciadorOS as a multi-tenant SaaS for service providers in general — electrical, air conditioning and other trades. Each company sees only its own data: quotes, service orders, scheduling, team and payments. It has a monthly paying client in the air-conditioning business.",
+    },
+    stack: ["Next.js", "React", "TypeScript", "Node.js", "Fastify", "Prisma", "Vitest"],
     links: [
       { tipo: "repo-private" },
       { tipo: "demo", href: "/demo/gerenciador-os/" },
@@ -35,13 +50,26 @@ export const projetos: Projeto[] = [
     sufixo: { pt: "— finanças em grupo", en: "— group finance" },
     ano: "2026",
     descricao: {
-      pt: "App que eu uso no dia a dia para finanças compartilhadas, sem limite de pessoas por grupo: despesas divididas igualmente, saldo “quem deve quem”, orçamento mensal, metas e relatórios. Login pelo Google, tema claro/escuro.",
-      en: "An app I use day to day for shared finances, no member limit per group: expenses split equally, a “who owes whom” balance, monthly budget, goals and reports. Google sign-in, light/dark theme.",
+      pt: "App no ar, com usuários ativos, para finanças compartilhadas sem limite de pessoas por grupo: despesas divididas igualmente, saldo “quem deve quem”, orçamento mensal, metas e relatórios. Login pelo Google, tema claro/escuro.",
+      en: "Live app with active users for shared finances, no member limit per group: expenses split equally, a “who owes whom” balance, monthly budget, goals and reports. Google sign-in, light/dark theme.",
     },
     stack: ["React", "Vite", "TypeScript", "Node / Express", "Firebase"],
     links: [
-      { tipo: "repo", href: "https://github.com/guilhermemorais23/financas-casal" },
+      { tipo: "repo", href: "https://github.com/guilhermemorais23/par-financas-grupo" },
       { tipo: "demo", href: "/demo/par/" },
+    ],
+  },
+  {
+    nome: "Prospecta PB",
+    sufixo: { pt: "— prospecção de empresas sem site", en: "— prospecting businesses without a website" },
+    ano: "2026",
+    descricao: {
+      pt: "MVP para encontrar empresas sem site em João Pessoa e na Paraíba, abordar pelo WhatsApp com questionário de briefing e gerar automaticamente uma prévia de landing page para fechar a venda de sites e sistemas.",
+      en: "MVP to find businesses without a website in João Pessoa and Paraíba, reach out on WhatsApp with a briefing questionnaire and automatically generate a landing-page preview to close sales of websites and systems.",
+    },
+    stack: ["JavaScript", "Node.js", "WhatsApp", "Google Places API"],
+    links: [
+      { tipo: "repo", href: "https://github.com/guilhermemorais23/prospecta-pb" },
     ],
   },
 ];
