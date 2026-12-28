@@ -50,3 +50,36 @@ export const stack = [
     itens: ["Git / GitHub", "GitHub Actions (CI/CD)", "Docker", "Render · Railway · Firebase · Cloudflare"],
   },
 ];
+
+/** Formação acadêmica (sem datas: período/previsão ainda não informados). */
+export const formacao = {
+  curso: {
+    pt: "Bacharelado em Engenharia de Software",
+    en: "B.Sc. in Software Engineering",
+  } satisfies L10n,
+  instituicao: {
+    pt: "Centro Universitário de João Pessoa (UNIPÊ)",
+    en: "Centro Universitário de João Pessoa (UNIPÊ), Brazil",
+  } satisfies L10n,
+  status: { pt: "cursando", en: "in progress" } satisfies L10n,
+};
+
+/** Métricas da página inicial — apenas números confirmados. */
+export const metricas: { valor: L10n; rotulo: L10n }[] = [
+  {
+    valor: { pt: "desde 2022", en: "since 2022" },
+    rotulo: { pt: "desenvolvedor full-stack", en: "full-stack developer" },
+  },
+  {
+    valor: { pt: "2", en: "2" },
+    rotulo: { pt: "clientes pagantes", en: "paying clients" },
+  },
+  {
+    valor: { pt: "uso diário", en: "daily use" },
+    rotulo: { pt: "sistemas em produção", en: "systems in production" },
+  },
+  {
+    valor: { pt: "no ar", en: "live" },
+    rotulo: { pt: "app com usuários ativos", en: "app with active users" },
+  },
+];

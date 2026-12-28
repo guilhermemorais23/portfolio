@@ -52,6 +52,7 @@ export const ui = {
   sections: {
     about: { pt: "Sobre", en: "About" },
     experience: { pt: "Experiência", en: "Experience" },
+    education: { pt: "Formação", en: "Education" },
     projects: { pt: "Projetos", en: "Selected work" },
     stack: { pt: "Stack", en: "Stack" },
     contact: { pt: "Contato", en: "Contact" },

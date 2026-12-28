@@ -1,6 +1,7 @@
 ---
 import { type Lang, t, ui } from "../lib/i18n";
 import { experiencia } from "../data/experiencia";
+import { formacao } from "../data/perfil";
 
 interface Props {
   lang: Lang;
@@ -25,4 +26,16 @@ const { lang } = Astro.props;
       </div>
     ))
   }
+  <div class="sheet-ref formacao-ref">
+    <span class="num">A—02.1</span>
+    <h2>{t(ui.sections.education, lang)}</h2>
+    <span class="rule"></span>
+  </div>
+  <div class="exp">
+    <div class="meta">{t(formacao.status, lang)}</div>
+    <div>
+      <h3>{t(formacao.curso, lang)}</h3>
+      <p>{t(formacao.instituicao, lang)}</p>
+    </div>
+  </div>
 </section>
