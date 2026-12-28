@@ -1,0 +1,1 @@
+function e(e){let t=e?.trim().charAt(0);return t?t.toLocaleUpperCase(`pt-BR`):`·`}export{e as t};

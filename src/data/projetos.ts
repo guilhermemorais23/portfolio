@@ -22,8 +22,8 @@ export const projetos: Projeto[] = [
     sufixo: { pt: "— sistema sob medida para a Sertech", en: "— custom system for Sertech" },
     ano: "2025—26",
     descricao: {
-      pt: "Sistema de ordens de serviço feito sob medida para a Sertech, empresa que o usa na operação diária. Perfis de acesso, fluxo de antes/depois com fotos e assinatura do cliente, geração de PDF e disparo de WhatsApp e e-mail. Atuei na arquitetura, na implementação e na migração do banco de MongoDB para PostgreSQL/Supabase (com migrations). Cliente pagante, em uso real.",
-      en: "Service-order system built to measure for Sertech, the company that uses it in its daily operation. Access roles, a before/after flow with photos and client signature, PDF generation and WhatsApp and email dispatch. I worked on architecture, implementation and the database migration from MongoDB to PostgreSQL/Supabase (with migrations). Paying client, in real use.",
+      pt: "Sistema de ordens de serviço feito sob medida para a Sertech, empresa que o usa na operação diária. Quatro perfis de acesso (admin, técnico, RH e portal do cliente), fluxo de antes/depois com fotos e assinatura do cliente, ponto da equipe com banco de horas, geração de PDF e disparo de WhatsApp e e-mail. Atuei na arquitetura, na implementação e na migração do banco de MongoDB para PostgreSQL/Supabase (com migrations). Cliente pagante, em uso real.",
+      en: "Service-order system built to measure for Sertech, the company that uses it in its daily operation. Four access roles (admin, technician, HR and a client portal), a before/after flow with photos and client signature, team time tracking with an hour bank, PDF generation and WhatsApp and email dispatch. I worked on architecture, implementation and the database migration from MongoDB to PostgreSQL/Supabase (with migrations). Paying client, in real use.",
     },
     stack: ["Next.js", "React", "Node / Express", "Supabase", "PostgreSQL", "JWT"],
     links: [
@@ -50,8 +50,8 @@ export const projetos: Projeto[] = [
     sufixo: { pt: "— finanças em grupo", en: "— group finance" },
     ano: "2026",
     descricao: {
-      pt: "App no ar, com usuários ativos, para finanças compartilhadas sem limite de pessoas por grupo: despesas divididas igualmente, saldo “quem deve quem”, orçamento mensal, metas e relatórios. Login pelo Google, tema claro/escuro.",
-      en: "Live app with active users for shared finances, no member limit per group: expenses split equally, a “who owes whom” balance, monthly budget, goals and reports. Google sign-in, light/dark theme.",
+      pt: "App no ar, com usuários ativos, para finanças compartilhadas sem limite de pessoas por grupo: despesas divididas igualmente, saldo “quem deve quem”, cartões com fatura e parcelas, contas a pagar, empréstimos, orçamento por categoria, metas e relatórios. Login pelo Google, tema claro/escuro.",
+      en: "Live app with active users for shared finances, no member limit per group: expenses split equally, a “who owes whom” balance, credit cards with statements and installments, bills to pay, loans, budget per category, goals and reports. Google sign-in, light/dark theme.",
     },
     stack: ["React", "Vite", "TypeScript", "Node / Express", "Firebase"],
     links: [

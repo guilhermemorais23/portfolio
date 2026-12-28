@@ -1,0 +1,1 @@
+import{H as e,W as t}from"./index.js";var n=t(e(),1),r=typeof window>`u`?null:window.matchMedia(`(min-width: 1024px)`);function i(e){return r?.addEventListener(`change`,e),()=>r?.removeEventListener(`change`,e)}function a(){return n.useSyncExternalStore(i,()=>r?.matches??!1)}export{a as t};
