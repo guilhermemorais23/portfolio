@@ -4,12 +4,12 @@ import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 
 // Site URL and base path.
-// The repo is named `portifolio`, so GitHub Pages serves it as a project
-// site under `/portifolio/`. If the repo is later renamed to
+// The repo is named `portfolio`, so GitHub Pages serves it as a project
+// site under `/portfolio/`. If the repo is later renamed to
 // `guilhermemorais23.github.io`, change `base` back to `"/"`.
 export default defineConfig({
   site: "https://guilhermemorais23.github.io",
-  base: "/portifolio/",
+  base: "/portfolio/",
   trailingSlash: "ignore",
   integrations: [sitemap()],
   vite: {
